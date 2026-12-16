@@ -1,0 +1,3 @@
+# Local env files (Vite loads .env.local; ".env-local" is not a Vite env file)
+.env-local
+**/.env-local
